@@ -1,4 +1,4 @@
-## Spec
+### Spec
 
 The application should do the following:
  - Listen to GPIO-ports for two buttons
