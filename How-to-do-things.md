@@ -14,4 +14,6 @@ then use the 'gpio' command:
 
 ### Wiring
 
+![Circut diagram](http://www.elinux.org/images/4/49/Input_button.png)
+
 Watch [this](https://www.youtube.com/watch?v=Bqk6M_XdIC0). Code is in python, but electronics are the same.
