@@ -21,3 +21,12 @@ then use the 'gpio' command:
 > A simple pushbutton or switch is very easy to connect to a GPIO, as shown above. When the button is pressed (or the switch is closed) the GPIO input will be '0'. When it is released (or the switch is opened) the GPIO will be '1'. R1 is a pull-up resistor, which "pulls" the GPIO input to 3.3V when the switch is open. 
 
 Also watch [this](https://www.youtube.com/watch?v=Bqk6M_XdIC0). Code is in python, but electronics are the same.
+
+### TUI (Text UI)
+
+Less sure what we should do here. Does not look like there is an easy way to use ncurses outside of C. Suggestions welcome. Some options:
+ 
+ - [bashsimplecurses](https://github.com/metal3d/bashsimplecurses)
+ - [tui](https://github.com/sri-arjuna/tui)
+ - [Dialog for entering users](http://invisible-island.net/dialog/dialog.html)
+ - [Newt](https://en.wikipedia.org/wiki/Newt_%28programming_library%29). Don't think we can use it in BASH, put it in there for fun :)
