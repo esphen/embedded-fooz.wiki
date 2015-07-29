@@ -14,6 +14,10 @@ then use the 'gpio' command:
 
 ### Wiring
 
-![Circut diagram](http://www.elinux.org/images/4/49/Input_button.png)
+> ![Circut diagram](http://www.elinux.org/images/4/49/Input_button.png)
+>
+> **From [elinux.org](http://www.elinux.org/RPi_GPIO_Interface_Circuits#Buttons_and_switches)**
+>
+> A simple pushbutton or switch is very easy to connect to a GPIO, as shown above. When the button is pressed (or the switch is closed) the GPIO input will be '0'. When it is released (or the switch is opened) the GPIO will be '1'. R1 is a pull-up resistor, which "pulls" the GPIO input to 3.3V when the switch is open. 
 
-Watch [this](https://www.youtube.com/watch?v=Bqk6M_XdIC0). Code is in python, but electronics are the same.
+Also watch [this](https://www.youtube.com/watch?v=Bqk6M_XdIC0). Code is in python, but electronics are the same.
