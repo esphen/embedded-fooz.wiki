@@ -1,6 +1,7 @@
 ### Spec
 
 The application should do the following:
+ - Support Debian Wheezy / Jessie
  - Listen to GPIO-ports for two [huge buttons](http://www.modmypi.com/raspberry-pi/hacking-and-prototyping/buttons-and-switches/massive-arcade-button-100mm-red/?limit=100)
  - Whenever input is detected, increment score kept in a file
  - Display score and fancy ascii things on a Text GUI in a terminal
