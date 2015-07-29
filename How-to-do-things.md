@@ -9,5 +9,5 @@ We can use [wiringPI](http://wiringpi.com/)
 
 then use the 'gpio' command:
 
-    gpio mode 0 out
-    gpio write 0 1
+    gpio mode 0 input (Put pin 0 into read mode)
+    gpio read 0 (Returns 0 or 1 that represents current logic level of pin)
