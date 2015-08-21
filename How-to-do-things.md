@@ -26,9 +26,4 @@ For IR breakbeam, the principle is a bit more complex, [but pretty much the same
 
 ### TUI (Text UI)
 
-Less sure what we should do here. Does not look like there is an easy way to use ncurses outside of C. Suggestions welcome. Some options:
- 
- - [bashsimplecurses](https://github.com/metal3d/bashsimplecurses)
- - [tui](https://github.com/sri-arjuna/tui)
- - [Dialog for entering users](http://invisible-island.net/dialog/dialog.html)
- - [Newt](https://en.wikipedia.org/wiki/Newt_%28programming_library%29). Don't think we can use it in BASH, put it in there for fun :)
+We tried to use [bashsimplecurses](https://github.com/metal3d/bashsimplecurses), but the append_command function was incredibly slow (up to 4 seconds every single redraw). So I wrote the view in C using curses to have compiled code instead of the interpreted bash. See [the src folder](https://github.com/esphen/embedded-fooz/tree/master/src).
