@@ -22,6 +22,8 @@ then use the 'gpio' command:
 
 Also watch [this](https://www.youtube.com/watch?v=Bqk6M_XdIC0). Code is in python, but electronics are the same.
 
+For IR breakbeam, the principle is a bit more complex, [but pretty much the same](https://learn.adafruit.com/ir-breakbeam-sensors/overview).
+
 ### TUI (Text UI)
 
 Less sure what we should do here. Does not look like there is an easy way to use ncurses outside of C. Suggestions welcome. Some options:
